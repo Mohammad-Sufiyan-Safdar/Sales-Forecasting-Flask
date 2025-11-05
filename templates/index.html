@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sales Forecasting</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Sales Forecasting App</h2>
+    <form method="POST" action="/predict">
+        <label>Day:</label>
+        <input type="number"name="day" required><br><br>
+        <label>Month:</label>
+        <input type="number"name="month" required><br><br>
+        <label>Year:</label>
+        <input type="number"name="year" required><br><br>
+        <button type="submit">Predict Sales</button>
+    </form>
+</body>
+</html>

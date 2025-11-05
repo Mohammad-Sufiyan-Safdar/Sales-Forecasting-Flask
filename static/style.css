@@ -1,0 +1,100 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background: linear-gradient(135deg, #4b79a1, #283e51);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+/* Card wrapper */
+.container {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 35px 40px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    text-align: center;
+    width: 400px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* Header */
+h2 {
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* Labels */
+label {
+    display: block;
+    text-align: left;
+    margin: 8px 0 4px;
+    font-size: 15.5px;
+    font-weight: 500;
+}
+
+/* Inputs */
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+/* Submit button */
+button {
+    background-color: #ffce00;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    transition: 0.3s;
+    margin-top: 5px;
+}
+
+button:hover {
+    background-color: #ffd84d;
+    transform: scale(1.05);
+}
+
+/* Prediction box */
+.result-box {
+    font-size: 32px;
+    background: rgba(255,255,255,0.2);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #ffce00;
+}
+
+/* Back button */
+.back-btn {
+    display: inline-block;
+    background: #ffce00;
+    padding: 10px 18px;
+    border-radius: 8px;
+    color: #333;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #ffd84d;
+    transform: scale(1.05);
+}
